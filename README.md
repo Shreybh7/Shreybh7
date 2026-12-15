@@ -1,11 +1,19 @@
 ## Hi there 👋
 ## About Me
-I’m a Senior Data Scientist / Data Operations professional with experience building end-to-end analytics and machine learning solutions at scale. I currently work at Daily Mail, where I develop product-facing ML models, experimentation frameworks, and data pipelines to drive revenue growth, user engagement, and operational efficiency.
+I’m a Senior Data Scientist / Data Operations professional with experience building end-to-end analytics and machine learning solutions at scale. Previously, I worked at Daily Mail, where I developed product-facing ML models, experimentation frameworks, and data pipelines to drive revenue growth, user engagement, and operational efficiency. I now work as a Data Engineer at Moody's.
 
 My work spans product analytics, experimentation, and applied machine learning — including funnel analysis, forecasting, recommendation systems, and causal reasoning with a strong focus on translating data insights into business and product decisions. I’ve worked with large-scale datasets, partnered with cross-functional teams, and led initiatives that improved revenue, engagement, and decision-making across the organization.
 
 ## Current Role
-Currently working at DailyMail US. I am looking for a full time opportunity in the field of Data Science, Machine Learning and Data Engineering.
+I am a Data Engineer at Moody's. My work covers two main areas:
+
+### Content Domain (Data Engineering)
+- Built and maintain data engineering products for Content Domain, the platform that hosts all of Moody's published documents, including credit opinions, press releases, rating methodologies, and more.
+- These documents come in many formats (Word, PDF, Excel) and are largely unstructured. I transform them into clean, structured datasets that business users can rely on.
+
+### Rating Committee Challenger (AI Project)
+- An AI-powered application that uses Moody's published documents to challenge ratings for CFG and SOC, giving the rating committee direct support and helping it identify gaps in its analysis.
+- Built as a Java application that uses Claude as its LLM.
 
 ## Tech Stack
 
